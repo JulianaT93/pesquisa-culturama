@@ -13,36 +13,37 @@
         <form action="" method="get" required>
             <fieldset>
                 <legend>Dados Pessoais</legend>
-                <label for="userName">Nome</label>
-                <input type="text" name="userName" required>
+                <label for="name">Nome</label>
+                <input id="name"type="text" name="userName" required>
                 <br>
                 <label for="age">Idade</label>
-                <input type="number" name="age" min="12" max="100" required>
+                <input id="age" type="number" name="userAge" min="12" max="100" required>
                 <br>
                 <label for="birthDate">Data de Nascimento</label>
-                <input type="date" name="birthDate" required>
+                <input id="birthDate" type="date" name="userBirthDate" required>
                 <br>
-                <label for="userEmail">E-mail</label>
-                <input type="email" name="userEmail" required>
-                <br>                <label for="userPhoneNumber">Telefone</label>
-                <input type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="DDD + número sem espaços ou hífen" required>
+                <label for="email">E-mail</label>
+                <input id="email" type="email" name="userEmail" required>
                 <br>
-                <label for="userImage">Upload de foto</label>
-                <input type="file" accept="image/*" name="userImage">
+                <label for="phoneNumber">Telefone</label>
+                <input id="phoneNumber" type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="DDD + número sem espaços ou hífen" required>
+                <br>
+                <label for="image">Upload de foto</label>
+                <input id="image" type="file" accept="image/*" name="userImage">
             </fieldset>
             <fieldset>
                 <legend>Perfil</legend>
                 <p>Gênero:</p>
-                <input type="radio" name="userGender" value="feminino">
-                <label for="userGender">Feminino</label>
-                <input type="radio" name="userGender" value="masculino">
-                <label for="userGender">Masculino</label>
-                <input type="radio" name="userGender" value="notInformed">
-                <label for="userGender">Prefiro não informar</label>
+                <input id="fem" type="radio" name="userGender" value="feminino">
+                <label for="fem">Feminino</label>
+                <input id="masc"type="radio" name="userGender" value="masculino">
+                <label for="masc">Masculino</label>
+                <input id="notInformed" type="radio" name="userGender" value="notInformed">
+                <label for="notInformed">Prefiro não informar</label>
                 <br>
 
                 <label for="maritalStatus">Estado civil:</label>
-                <select name="maritalStatus">
+                <select id="maritalStatus" name="userMaritalStatus">
                     <option value="notInformed">Selecione...</option>
                     <option value="solteiro">Solteiro(a)</option>
                     <option value="casado">Casado(a)</option>
@@ -50,8 +51,8 @@
                     <option value="viuvo">Viúvo(a)</option>
                 </select>
 
-                <label for="userState">Estado:</label>
-                <select name="userState" required>
+                <label for="state">Estado:</label>
+                <select id="state" name="userState" required>
                     <option value="notInformed">Selecione...</option>
                     <option value="acre">Acre</option>
                     <option value="alagoas">Alagoas</option>
@@ -82,23 +83,23 @@
                     <option value="tocantins">Tocantins</option>
                 </select>
 
-                <label for="userCity">Cidade:</label>
-                <input type="text" id="userCity" name="userCity" autocomplete="address-level2" placeholder="Ex.: São Paulo">
+                <label for="city">Cidade:</label>
+                <input id="city" type="text" name="userCity" autocomplete="address-level2" placeholder="Ex.: São Paulo">
             </fieldset>
             <fieldset>
                 <legend>Hábitos</legend>
                 <p>Redes Sociais:</p>
-                <input type="checkbox" name="social" value="instagram">
-                <label for="social">Instagram</label>
+                <input id="instagram" type="checkbox" name="social" value="instagram">
+                <label for="instagram">Instagram</label>
                 <br>
-                <input type="checkbox" name="social" value="facebook">
-                <label for="social">Facebook</label>
+                <input id="facebook" type="checkbox" name="social" value="facebook">
+                <label for="facebook">Facebook</label>
                 <br>
-                <input type="checkbox" name="social" value="linkedin">
-                <label for="social">LinkedIn</label>
+                <input id="linkedin" type="checkbox" name="social" value="linkedin">
+                <label for="linkedin">LinkedIn</label>
                 <br>
-                <input type="checkbox" name="social" value="x">
-                <label for="social">X (Twitter)</label>
+                <input id="x" type="checkbox" name="social" value="x">
+                <label for="x">X (Twitter)</label>
             </fieldset>
             <button type="submit">Enviar</button>
         </form>
